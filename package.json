@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "vite": "^7.1.5"
+  },
+  "name": "vite-starter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "flatpickr": "^4.6.13",
+    "notiflix": "^3.2.8"
+  }
+}
